@@ -1,0 +1,15 @@
+{
+    "name": "Riya Sharma",
+    "age": 19,
+    "gender": "Female",
+    "marks": [
+        88,
+        90,
+        54,
+        45,
+        44,
+        91
+    ],
+    "qualification_exam": "NEET",
+    "desired_course": "MBBS"
+}

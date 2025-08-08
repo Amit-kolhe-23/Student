@@ -1,0 +1,15 @@
+{
+    "name": "Rahul Gupta",
+    "age": 17,
+    "gender": "Male",
+    "marks": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+    ],
+    "qualification_exam": "NEET",
+    "desired_course": "MBBS"
+}

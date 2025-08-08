@@ -1,0 +1,15 @@
+{
+    "eligible": false,
+    "message": "Not eligible for MBBS",
+    "recommended_courses": [
+        "B.Com",
+        "BBA",
+        "BBM",
+        "CA",
+        "BA in History",
+        "BA in Psychology",
+        "BA in Sociology",
+        "BA in Political Science",
+        "BA in English"
+    ]
+}

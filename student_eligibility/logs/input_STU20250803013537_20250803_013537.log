@@ -1,0 +1,15 @@
+{
+    "name": "Rahul Desai",
+    "age": 21,
+    "gender": "Male",
+    "marks": [
+        78,
+        80,
+        76,
+        79,
+        77,
+        82
+    ],
+    "qualification_exam": "NEET",
+    "desired_course": "Computer Science Engineering"
+}

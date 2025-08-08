@@ -1,0 +1,15 @@
+{
+    "name": "Amit Kolhe",
+    "age": 18,
+    "gender": "Male",
+    "marks": [
+        74,
+        76,
+        73,
+        75,
+        77,
+        74
+    ],
+    "qualification_exam": "JEE",
+    "desired_course": "Computer Science Engineering"
+}

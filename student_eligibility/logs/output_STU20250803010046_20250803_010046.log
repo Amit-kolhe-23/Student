@@ -1,0 +1,20 @@
+{
+    "eligible": false,
+    "message": "Not eligible for Computer Science Engineering",
+    "recommended_courses": [
+        "Mechanical Engineering",
+        "Electrical Engineering",
+        "Civil Engineering",
+        "Electronics and Communication Engineering",
+        "BPT",
+        "B.Com",
+        "BBA",
+        "BBM",
+        "CA",
+        "BA in History",
+        "BA in Psychology",
+        "BA in Sociology",
+        "BA in Political Science",
+        "BA in English"
+    ]
+}

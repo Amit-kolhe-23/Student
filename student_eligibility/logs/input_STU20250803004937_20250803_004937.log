@@ -1,0 +1,15 @@
+{
+    "name": "Test Student",
+    "age": 19,
+    "gender": "Male",
+    "marks": [
+        60,
+        62,
+        58,
+        61,
+        59,
+        63
+    ],
+    "qualification_exam": "NEET",
+    "desired_course": "MBBS"
+}

@@ -1,0 +1,15 @@
+{
+    "name": "Sneha Verma",
+    "age": 18,
+    "gender": "Female",
+    "marks": [
+        60,
+        62,
+        59,
+        63,
+        61,
+        58
+    ],
+    "qualification_exam": "NEET",
+    "desired_course": "MBBS"
+}

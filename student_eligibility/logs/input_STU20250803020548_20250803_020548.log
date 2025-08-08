@@ -1,0 +1,15 @@
+{
+    "name": "Tanuja Sharma",
+    "age": 17,
+    "gender": "Female",
+    "marks": [
+        75,
+        77,
+        76,
+        74,
+        78,
+        75
+    ],
+    "qualification_exam": "NEET",
+    "desired_course": "MBBS"
+}

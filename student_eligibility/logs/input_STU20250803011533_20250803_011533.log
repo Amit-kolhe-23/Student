@@ -1,0 +1,15 @@
+{
+    "name": "Pooja Deshmukh",
+    "age": 21,
+    "gender": "Female",
+    "marks": [
+        60,
+        62,
+        65,
+        63,
+        61,
+        64
+    ],
+    "qualification_exam": "NEET",
+    "desired_course": "MBBS"
+}
